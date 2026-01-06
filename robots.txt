@@ -1,0 +1,23 @@
+User-agent: *
+
+# ❌ Block only useless query parameters (duplicate/thin)
+Disallow: /*?add_to_wishlist=
+Disallow: /*?remove_item=
+Disallow: /*?display_mode=
+Disallow: /*?shopvar=
+Disallow: /*?shopvar0=
+Disallow: /*?post_type=product&product_order=
+
+# ❌ Block internal search results (thin/duplicate pages)
+Disallow: /?s=
+Disallow: /search
+Disallow: /discover
+
+# ❌ Block cart/checkout/account areas (not useful for SEO indexing)
+Disallow: /cart
+Disallow: /checkout
+Disallow: /my-account
+Disallow: /wishlist
+
+# ✅ Sitemap
+Sitemap: https://ponnobd.com/sitemap.xml

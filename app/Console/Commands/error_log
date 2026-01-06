@@ -1,0 +1,4 @@
+[20-Dec-2025 10:39:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Console\Command" not found in /home/pentanik/ponnobd.com/app/Console/Commands/GenerateMetaCatalogCsv.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/pentanik/ponnobd.com/app/Console/Commands/GenerateMetaCatalogCsv.php on line 8

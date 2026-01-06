@@ -1,0 +1,171 @@
+[02-Sep-2025 05:31:35 UTC] PHP Warning:  require(/home/pentanik/ponnobd.com/vendor/autoload.php): Failed to open stream: No such file or directory in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 05:31:35 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pentanik/ponnobd.com/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/pentanik/ponnobd.com/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 05:31:58 UTC] PHP Warning:  require(/home/pentanik/ponnobd.com/vendor/autoload.php): Failed to open stream: No such file or directory in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 05:31:58 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pentanik/ponnobd.com/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/pentanik/ponnobd.com/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 05:31:59 UTC] PHP Warning:  require(/home/pentanik/ponnobd.com/vendor/autoload.php): Failed to open stream: No such file or directory in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 05:31:59 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pentanik/ponnobd.com/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/pentanik/ponnobd.com/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 05:32:01 UTC] PHP Warning:  require(/home/pentanik/ponnobd.com/vendor/autoload.php): Failed to open stream: No such file or directory in /home/pentanik/ponnobd.com/artisan on line 18
+[02-Sep-2025 05:32:01 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pentanik/ponnobd.com/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/pentanik/ponnobd.com/artisan:18
+Stack trace:
+#0 {main}
+  thrown in /home/pentanik/ponnobd.com/artisan on line 18
+[02-Sep-2025 05:32:17 UTC] PHP Warning:  require(/home/pentanik/ponnobd.com/vendor/autoload.php): Failed to open stream: No such file or directory in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 05:32:17 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pentanik/ponnobd.com/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/pentanik/ponnobd.com/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 05:32:46 UTC] PHP Warning:  require(/home/pentanik/ponnobd.com/vendor/autoload.php): Failed to open stream: No such file or directory in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 05:32:46 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pentanik/ponnobd.com/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/pentanik/ponnobd.com/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 05:32:55 UTC] PHP Warning:  require(/home/pentanik/ponnobd.com/vendor/autoload.php): Failed to open stream: No such file or directory in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 05:32:55 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pentanik/ponnobd.com/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/pentanik/ponnobd.com/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 05:32:56 UTC] PHP Warning:  require(/home/pentanik/ponnobd.com/vendor/autoload.php): Failed to open stream: No such file or directory in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 05:32:56 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pentanik/ponnobd.com/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/pentanik/ponnobd.com/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 05:33:01 UTC] PHP Warning:  require(/home/pentanik/ponnobd.com/vendor/autoload.php): Failed to open stream: No such file or directory in /home/pentanik/ponnobd.com/artisan on line 18
+[02-Sep-2025 05:33:01 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pentanik/ponnobd.com/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/pentanik/ponnobd.com/artisan:18
+Stack trace:
+#0 {main}
+  thrown in /home/pentanik/ponnobd.com/artisan on line 18
+[02-Sep-2025 05:33:35 UTC] PHP Warning:  require(/home/pentanik/ponnobd.com/vendor/autoload.php): Failed to open stream: No such file or directory in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 05:33:35 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pentanik/ponnobd.com/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/pentanik/ponnobd.com/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 05:33:36 UTC] PHP Warning:  require(/home/pentanik/ponnobd.com/vendor/autoload.php): Failed to open stream: No such file or directory in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 05:33:36 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pentanik/ponnobd.com/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/pentanik/ponnobd.com/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 05:33:49 UTC] PHP Warning:  require(/home/pentanik/ponnobd.com/vendor/autoload.php): Failed to open stream: No such file or directory in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 05:33:49 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pentanik/ponnobd.com/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/pentanik/ponnobd.com/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 05:33:49 UTC] PHP Warning:  require(/home/pentanik/ponnobd.com/vendor/autoload.php): Failed to open stream: No such file or directory in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 05:33:49 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pentanik/ponnobd.com/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/pentanik/ponnobd.com/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 05:33:53 UTC] PHP Warning:  require(/home/pentanik/ponnobd.com/vendor/autoload.php): Failed to open stream: No such file or directory in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 05:33:53 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pentanik/ponnobd.com/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/pentanik/ponnobd.com/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 05:33:54 UTC] PHP Warning:  require(/home/pentanik/ponnobd.com/vendor/autoload.php): Failed to open stream: No such file or directory in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 05:33:54 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pentanik/ponnobd.com/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/pentanik/ponnobd.com/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 05:34:01 UTC] PHP Warning:  require(/home/pentanik/ponnobd.com/vendor/autoload.php): Failed to open stream: No such file or directory in /home/pentanik/ponnobd.com/artisan on line 18
+[02-Sep-2025 05:34:01 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pentanik/ponnobd.com/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/pentanik/ponnobd.com/artisan:18
+Stack trace:
+#0 {main}
+  thrown in /home/pentanik/ponnobd.com/artisan on line 18
+[02-Sep-2025 05:38:34 UTC] PHP Warning:  require(/home/pentanik/ponnobd.com/vendor/autoload.php): Failed to open stream: No such file or directory in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 05:38:34 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pentanik/ponnobd.com/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/pentanik/ponnobd.com/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 05:38:48 UTC] PHP Warning:  require(/home/pentanik/ponnobd.com/vendor/autoload.php): Failed to open stream: No such file or directory in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 05:38:48 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pentanik/ponnobd.com/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/pentanik/ponnobd.com/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 10:40:40 UTC] PHP Warning:  require(/home/pentanik/ponnobd.com/vendor/autoload.php): Failed to open stream: No such file or directory in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 10:40:40 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pentanik/ponnobd.com/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/pentanik/ponnobd.com/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 10:40:51 UTC] PHP Warning:  require(/home/pentanik/ponnobd.com/vendor/autoload.php): Failed to open stream: No such file or directory in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 10:40:51 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pentanik/ponnobd.com/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/pentanik/ponnobd.com/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 10:41:01 UTC] PHP Warning:  require(/home/pentanik/ponnobd.com/vendor/autoload.php): Failed to open stream: No such file or directory in /home/pentanik/ponnobd.com/artisan on line 18
+[02-Sep-2025 10:41:01 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pentanik/ponnobd.com/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/pentanik/ponnobd.com/artisan:18
+Stack trace:
+#0 {main}
+  thrown in /home/pentanik/ponnobd.com/artisan on line 18
+[02-Sep-2025 10:41:16 UTC] PHP Warning:  require(/home/pentanik/ponnobd.com/vendor/autoload.php): Failed to open stream: No such file or directory in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 10:41:16 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pentanik/ponnobd.com/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/pentanik/ponnobd.com/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 10:41:37 UTC] PHP Warning:  require(/home/pentanik/ponnobd.com/vendor/autoload.php): Failed to open stream: No such file or directory in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 10:41:37 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pentanik/ponnobd.com/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/pentanik/ponnobd.com/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 10:42:01 UTC] PHP Warning:  require(/home/pentanik/ponnobd.com/vendor/autoload.php): Failed to open stream: No such file or directory in /home/pentanik/ponnobd.com/artisan on line 18
+[02-Sep-2025 10:42:01 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pentanik/ponnobd.com/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/pentanik/ponnobd.com/artisan:18
+Stack trace:
+#0 {main}
+  thrown in /home/pentanik/ponnobd.com/artisan on line 18
+[02-Sep-2025 10:42:52 UTC] PHP Warning:  require(/home/pentanik/ponnobd.com/vendor/autoload.php): Failed to open stream: No such file or directory in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 10:42:52 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pentanik/ponnobd.com/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/pentanik/ponnobd.com/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 10:43:01 UTC] PHP Warning:  require(/home/pentanik/ponnobd.com/vendor/autoload.php): Failed to open stream: No such file or directory in /home/pentanik/ponnobd.com/artisan on line 18
+[02-Sep-2025 10:43:01 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pentanik/ponnobd.com/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/pentanik/ponnobd.com/artisan:18
+Stack trace:
+#0 {main}
+  thrown in /home/pentanik/ponnobd.com/artisan on line 18
+[02-Sep-2025 10:43:09 UTC] PHP Warning:  require(/home/pentanik/ponnobd.com/vendor/autoload.php): Failed to open stream: No such file or directory in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 10:43:09 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pentanik/ponnobd.com/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/pentanik/ponnobd.com/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 10:43:37 UTC] PHP Warning:  require(/home/pentanik/ponnobd.com/vendor/autoload.php): Failed to open stream: No such file or directory in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 10:43:37 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pentanik/ponnobd.com/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/pentanik/ponnobd.com/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 10:43:42 UTC] PHP Warning:  require(/home/pentanik/ponnobd.com/vendor/autoload.php): Failed to open stream: No such file or directory in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 10:43:42 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pentanik/ponnobd.com/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/pentanik/ponnobd.com/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 10:43:48 UTC] PHP Warning:  require(/home/pentanik/ponnobd.com/vendor/autoload.php): Failed to open stream: No such file or directory in /home/pentanik/ponnobd.com/index.php on line 34
+[02-Sep-2025 10:43:48 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/pentanik/ponnobd.com/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/pentanik/ponnobd.com/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/pentanik/ponnobd.com/index.php on line 34
+[24-Sep-2025 00:00:00 Asia/Dhaka] PHP Warning:  unlink(/home/pentanik/ponnobd.com/storage/logs/laravel-2025-09-10.log): No such file or directory in /home/pentanik/ponnobd.com/vendor/monolog/monolog/src/Monolog/Handler/RotatingFileHandler.php on line 156
+[02-Oct-2025 21:29:22 Asia/Dhaka] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in /home/pentanik/ponnobd.com/vendor/symfony/finder/Iterator/RecursiveDirectoryIterator.php on line 77
+[02-Oct-2025 21:29:26 Asia/Dhaka] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in /home/pentanik/ponnobd.com/vendor/livewire/livewire/src/Mechanisms/HandleComponents/Checksum.php on line 25
+[02-Oct-2025 21:34:13 Asia/Dhaka] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in /home/pentanik/ponnobd.com/vendor/laravel/framework/src/Illuminate/Routing/RouteGroup.php on line 27
+[19-Oct-2025 18:36:13 Asia/Dhaka] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in /home/pentanik/ponnobd.com/vendor/laravel/framework/src/Illuminate/Encryption/Encrypter.php on line 102
+[19-Oct-2025 18:37:11 Asia/Dhaka] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in /home/pentanik/ponnobd.com/vendor/spatie/backtrace/src/CodeSnippets/FileSnippetProvider.php on line 12
+[19-Oct-2025 18:38:05 Asia/Dhaka] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in /home/pentanik/ponnobd.com/vendor/spatie/backtrace/src/CodeSnippets/FileSnippetProvider.php on line 21
+[11-Nov-2025 00:00:05 Asia/Dhaka] PHP Warning:  unlink(/home/pentanik/ponnobd.com/storage/logs/laravel-2025-10-28.log): No such file or directory in /home/pentanik/ponnobd.com/vendor/monolog/monolog/src/Monolog/Handler/RotatingFileHandler.php on line 156
+[08-Dec-2025 00:00:01 Asia/Dhaka] PHP Warning:  unlink(/home/pentanik/ponnobd.com/storage/logs/laravel-2025-11-24.log): No such file or directory in /home/pentanik/ponnobd.com/vendor/monolog/monolog/src/Monolog/Handler/RotatingFileHandler.php on line 156
+[20-Dec-2025 10:45:39 UTC] PHP Fatal error:  Cannot redeclare App\Console\Kernel::schedule() in /home/pentanik/ponnobd.com/app/Console/Kernel.php on line 34
+[20-Dec-2025 10:49:09 UTC] PHP Fatal error:  Cannot redeclare App\Console\Kernel::schedule() in /home/pentanik/ponnobd.com/app/Console/Kernel.php on line 34
+[20-Dec-2025 10:49:10 UTC] PHP Fatal error:  Cannot redeclare App\Console\Kernel::schedule() in /home/pentanik/ponnobd.com/app/Console/Kernel.php on line 34
+[20-Dec-2025 10:49:27 UTC] PHP Fatal error:  Cannot redeclare App\Console\Kernel::schedule() in /home/pentanik/ponnobd.com/app/Console/Kernel.php on line 34
+[20-Dec-2025 10:49:38 UTC] PHP Fatal error:  Cannot redeclare App\Console\Kernel::schedule() in /home/pentanik/ponnobd.com/app/Console/Kernel.php on line 34
+[20-Dec-2025 10:49:42 UTC] PHP Fatal error:  Cannot redeclare App\Console\Kernel::schedule() in /home/pentanik/ponnobd.com/app/Console/Kernel.php on line 34
+[20-Dec-2025 10:49:52 UTC] PHP Fatal error:  Cannot redeclare App\Console\Kernel::schedule() in /home/pentanik/ponnobd.com/app/Console/Kernel.php on line 34
+[20-Dec-2025 10:50:04 UTC] PHP Fatal error:  Cannot redeclare App\Console\Kernel::schedule() in /home/pentanik/ponnobd.com/app/Console/Kernel.php on line 34
+[20-Dec-2025 10:51:36 UTC] PHP Fatal error:  Cannot redeclare App\Console\Kernel::schedule() in /home/pentanik/ponnobd.com/app/Console/Kernel.php on line 34
+[20-Dec-2025 10:51:46 UTC] PHP Fatal error:  Cannot redeclare App\Console\Kernel::schedule() in /home/pentanik/ponnobd.com/app/Console/Kernel.php on line 34
+[20-Dec-2025 10:54:53 UTC] PHP Fatal error:  Cannot redeclare App\Console\Kernel::schedule() in /home/pentanik/ponnobd.com/app/Console/Kernel.php on line 34
+[20-Dec-2025 10:55:22 UTC] PHP Fatal error:  Cannot redeclare App\Console\Kernel::schedule() in /home/pentanik/ponnobd.com/app/Console/Kernel.php on line 34
